@@ -1,0 +1,1795 @@
+```html
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>রোকন একাডেমি — শিক্ষাই জাতির মেরুদণ্ড | রণচণ্ডী চতুর পাড়া</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Hind Siliguri & Noto Sans Bengali -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Hind Siliguri"', '"Noto Sans Bengali"', 'sans-serif'],
+            bengali: ['"Noto Sans Bengali"', '"Hind Siliguri"', 'sans-serif'],
+          },
+          colors: {
+            academy: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              200: '#c7d2fe',
+              600: '#3730a3',
+              700: '#312e81',
+              800: '#1e1b4b',
+              900: '#0f172a',
+            },
+            emeraldEdu: {
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              200: '#a7f3d0',
+              400: '#34d399',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
+              800: '#065f46',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* প্রিন্ট করার সময় অতিরিক্ত নেভিগেশন, ফর্ম ও অপ্রয়োজনীয় অংশ লুকানোর স্টাইল */
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+      header,
+      footer,
+      #home,
+      #classes,
+      #notes,
+      #gallery,
+      #admission-heading-block,
+      #admission-form-card,
+      #receipt-actions {
+        display: none !important;
+      }
+      #admission {
+        padding: 0 !important;
+        background: #ffffff !important;
+      }
+      #admission-receipt {
+        display: block !important;
+        border: 2px solid #1e1b4b !important;
+        box-shadow: none !important;
+        background: #ffffff !important;
+        margin-top: 0 !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-academy-800 selection:text-white">
+
+  <!-- টপ হেল্পলাইন বার (মোবাইল ও ডেস্কটপে দ্রুত কল ও কপি সুবিধা) -->
+  <div class="bg-academy-900 text-slate-200 text-xs sm:text-sm border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-col sm:flex-row items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-3 gap-y-1 text-center sm:text-left">
+        <span class="font-semibold text-emeraldEdu-400">“শিক্ষাই জাতির মেরুদণ্ড”</span>
+        <span class="text-white/30 hidden sm:inline">|</span>
+        <span>📍 রণচণ্ডী চতুর পাড়া • প্রতিষ্ঠিত ২০১৯ (৭ম বর্ষে)</span>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+        <!-- নম্বর ১: 01309401992 -->
+        <div class="inline-flex items-center gap-1.5 bg-white/10 rounded-lg px-2.5 py-1">
+          <a href="tel:01309401992" class="font-semibold text-white hover:text-emeraldEdu-300 transition-colors">
+            📞 01309401992
+          </a>
+          <button
+            type="button"
+            data-copy-phone="01309401992"
+            aria-label="01309401992 নম্বর কপি করুন"
+            class="copy-phone-btn text-[11px] px-1.5 py-0.5 rounded bg-emeraldEdu-600 hover:bg-emeraldEdu-500 text-white font-semibold transition-colors cursor-pointer"
+          >
+            কপি
+          </button>
+        </div>
+
+        <!-- নম্বর ২: 01332373390 -->
+        <div class="inline-flex items-center gap-1.5 bg-white/10 rounded-lg px-2.5 py-1">
+          <a href="tel:01332373390" class="font-semibold text-white hover:text-emeraldEdu-300 transition-colors">
+            📞 01332373390
+          </a>
+          <button
+            type="button"
+            data-copy-phone="01332373390"
+            aria-label="01332373390 নম্বর কপি করুন"
+            class="copy-phone-btn text-[11px] px-1.5 py-0.5 rounded bg-emeraldEdu-600 hover:bg-emeraldEdu-500 text-white font-semibold transition-colors cursor-pointer"
+          >
+            কপি
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- স্টিকি নেভিগেশন বার -->
+  <header class="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-slate-200/90 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-18">
+        <!-- একাডেমির লোগো ও পরিচয় -->
+        <a href="#home" class="flex items-center gap-3 group min-w-0">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-academy-800 via-academy-700 to-emeraldEdu-600 flex items-center justify-center text-white font-bold text-lg shadow-sm shrink-0 group-hover:scale-105 transition-transform">
+            র
+          </div>
+          <div class="truncate">
+            <span class="block text-lg sm:text-xl font-bold text-academy-900 leading-tight truncate">
+              রোকন একাডেমি
+            </span>
+            <span class="block text-[11px] sm:text-xs font-medium text-emeraldEdu-700 truncate">
+              ৬ষ্ঠ – ১০ম শ্রেণি • রণচণ্ডী চতুর পাড়া (২০১৯ থেকে)
+            </span>
+          </div>
+        </a>
+
+        <!-- ডেস্কটপ ন্যাভিগেশন মেনু -->
+        <nav aria-label="প্রধান ন্যাভিগেশন" class="hidden lg:flex items-center gap-5 text-sm font-semibold text-slate-700">
+          <a href="#home" class="hover:text-academy-700 py-2 transition-colors">মূল পাতা</a>
+          <a href="#classes" class="hover:text-academy-700 py-2 transition-colors">ক্লাস ও রুটিন</a>
+          <a href="#notes" class="hover:text-academy-700 py-2 transition-colors">নোটস ও সাজেশন</a>
+          <a href="#gallery" class="hover:text-academy-700 py-2 transition-colors">ছবি ও গ্যালারি</a>
+          <a href="#admission" class="px-4 py-2.5 rounded-xl bg-emeraldEdu-600 hover:bg-emeraldEdu-700 text-white transition-colors shadow-sm">
+            অনলাইন ভর্তি
+          </a>
+        </nav>
+
+        <!-- মোবাইল মেনু বাটন -->
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="মেনু খুলুন বা বন্ধ করুন"
+          class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-academy-700 transition-colors cursor-pointer"
+        >
+          <svg id="hamburger-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="hamburger-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- মোবাইল ড্রপডাউন মেনু -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-5 space-y-1.5 shadow-md">
+      <a href="#home" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-academy-50 hover:text-academy-800 transition-colors">
+        মূল পাতা
+      </a>
+      <a href="#classes" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-academy-50 hover:text-academy-800 transition-colors">
+        ক্লাস ও রুটিন
+      </a>
+      <a href="#notes" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-academy-50 hover:text-academy-800 transition-colors">
+        নোটস ও সাজেশন
+      </a>
+      <a href="#gallery" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-academy-50 hover:text-academy-800 transition-colors">
+        ছবি ও গ্যালারি
+      </a>
+      <a href="#admission" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold bg-emeraldEdu-600 text-white text-center hover:bg-emeraldEdu-700 transition-colors">
+        অনলাইন ভর্তি
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ১. হিরো ও মূল পাতা সেকশন -->
+    <section id="home" class="relative overflow-hidden bg-gradient-to-br from-academy-900 via-academy-800 to-slate-900 text-white pt-12 pb-16 sm:pt-16 sm:pb-24">
+      <div aria-hidden="true" class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 24px 24px;"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-10 items-start">
+          <!-- বাম কলাম: পরিচিতি, মূলমন্ত্র ও ব্যাচের সংক্ষিপ্ত সময়সূচি -->
+          <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+            <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/15 text-emeraldEdu-200 text-xs sm:text-sm font-medium">
+              <span>📍 রণচণ্ডী চতুর পাড়া</span>
+              <span class="text-white/40">•</span>
+              <span>প্রতিষ্ঠিত ২০১৯ (৭ম বর্ষে পদার্পণ)</span>
+              <span class="text-white/40">•</span>
+              <span>৬ষ্ঠ – ১০ম শ্রেণি</span>
+            </div>
+
+            <div class="space-y-2">
+              <p class="text-emeraldEdu-400 font-bold text-base sm:text-lg tracking-wide">
+                “শিক্ষাই জাতির মেরুদণ্ড”
+              </p>
+              <h1 class="text-3xl sm:text-5xl font-bold leading-tight tracking-tight text-white">
+                রোকন একাডেমি
+              </h1>
+            </div>
+
+            <p class="text-slate-200 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0 font-bengali">
+              ২০১৯ সালে প্রতিষ্ঠিত রোকন একাডেমি বর্তমানে ৭ম বর্ষে ৬ষ্ঠ থেকে ১০ম শ্রেণির শিক্ষার্থীদের জন্য সুশৃঙ্খল ও যত্নশীল প্রাইভেট পাঠদান পরিচালনা করছে। ইংরেজি ১ম ও ২য়, গণিত, বিজ্ঞান/বা. ও বি. এবং ৯ম-১০ম শ্রেণির বিজ্ঞান/মানবিক বিষয়সমূহে নিয়মিত ব্যাচ ও সাজেশনের মাধ্যমে শিক্ষার্থীদের প্রস্তুত করা হয়।
+            </p>
+
+            <!-- মূল CTA বাটনসমূহ -->
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-1">
+              <a
+                href="#admission"
+                class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-emeraldEdu-500 hover:bg-emeraldEdu-600 text-slate-950 hover:text-white font-bold text-base shadow-lg shadow-emeraldEdu-950/40 transition-all text-center"
+              >
+                অনলাইন ভর্তি আবেদন
+              </a>
+              <a
+                href="#classes"
+                class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/25 font-semibold text-base transition-all text-center"
+              >
+                বিস্তারিত রুটিন দেখুন
+              </a>
+              <a
+                href="#notes"
+                class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-white/5 hover:bg-white/15 text-emeraldEdu-200 border border-white/15 font-semibold text-base transition-all text-center"
+              >
+                নোটস ও সাজেশন
+              </a>
+            </div>
+
+            <!-- যোগাযোগ নম্বর কার্ড -->
+            <div class="pt-2">
+              <div class="rounded-2xl bg-white/10 border border-white/15 p-4 sm:p-5 text-left">
+                <p class="text-xs font-bold uppercase tracking-wider text-emeraldEdu-300 mb-3">
+                  সরাসরি যোগাযোগ ও ভর্তির তথ্য
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div class="flex items-center justify-between gap-2 bg-slate-950/40 rounded-xl px-3.5 py-2.5 border border-white/10">
+                    <div>
+                      <span class="block text-[11px] text-slate-300">যোগাযোগ নম্বর ১</span>
+                      <a href="tel:01309401992" class="text-base font-bold text-white hover:text-emeraldEdu-300 font-mono">
+                        01309401992
+                      </a>
+                    </div>
+                    <div class="flex items-center gap-1.5">
+                      <a
+                        href="tel:01309401992"
+                        class="px-2.5 py-1.5 rounded-lg bg-emeraldEdu-600 hover:bg-emeraldEdu-500 text-white text-xs font-semibold transition-colors"
+                      >
+                        কল দিন
+                      </a>
+                      <button
+                        type="button"
+                        data-copy-phone="01309401992"
+                        class="copy-phone-btn px-2.5 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-white text-xs font-semibold transition-colors cursor-pointer"
+                      >
+                        কপি
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="flex items-center justify-between gap-2 bg-slate-950/40 rounded-xl px-3.5 py-2.5 border border-white/10">
+                    <div>
+                      <span class="block text-[11px] text-slate-300">যোগাযোগ নম্বর ২</span>
+                      <a href="tel:01332373390" class="text-base font-bold text-white hover:text-emeraldEdu-300 font-mono">
+                        01332373390
+                      </a>
+                    </div>
+                    <div class="flex items-center gap-1.5">
+                      <a
+                        href="tel:01332373390"
+                        class="px-2.5 py-1.5 rounded-lg bg-emeraldEdu-600 hover:bg-emeraldEdu-500 text-white text-xs font-semibold transition-colors"
+                      >
+                        কল দিন
+                      </a>
+                      <button
+                        type="button"
+                        data-copy-phone="01332373390"
+                        class="copy-phone-btn px-2.5 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-white text-xs font-semibold transition-colors cursor-pointer"
+                      >
+                        কপি
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ডান কলাম: সকল ব্যাচের সময়সূচি ও বিষয়ের একনজর সারসংক্ষেপ -->
+          <div class="lg:col-span-5">
+            <div class="rounded-2xl bg-white text-slate-800 p-5 sm:p-6 shadow-2xl border border-white/20 space-y-4">
+              <div class="flex items-center justify-between border-b border-slate-100 pb-3.5">
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-emeraldEdu-700">ব্যাচ টাইমিং সারসংক্ষেপ</span>
+                  <h2 class="text-lg sm:text-xl font-bold text-academy-900 mt-0.5">শ্রেণিভিত্তিক ক্লাস সময় ও বিষয়</h2>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-academy-50 text-academy-800 text-xs font-bold shrink-0">
+                  ৭ম বর্ষ
+                </span>
+              </div>
+
+              <div class="space-y-3 text-sm">
+                <!-- ৬ষ্ঠ শ্রেণি -->
+                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                  <div class="flex flex-wrap items-center justify-between gap-1 mb-1">
+                    <h3 class="font-bold text-academy-900">৬ষ্ঠ শ্রেণি</h3>
+                    <span class="text-xs font-bold text-emeraldEdu-700 bg-emeraldEdu-50 px-2.5 py-0.5 rounded-full">
+                      বিকাল ৪:০০ – ৫:৩০
+                    </span>
+                  </div>
+                  <p class="text-xs sm:text-sm text-slate-600">
+                    <strong class="text-slate-800">বিষয়:</strong> ইংরেজি ১ম + ২য়, গণিত, বিজ্ঞান/বা. ও বি.
+                  </p>
+                </div>
+
+                <!-- ৭ম ও ৮ম শ্রেণি -->
+                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                  <div class="flex flex-wrap items-center justify-between gap-1 mb-1">
+                    <h3 class="font-bold text-academy-900">৭ম ও ৮ম শ্রেণি</h3>
+                    <span class="text-xs font-bold text-academy-800 bg-academy-100 px-2.5 py-0.5 rounded-full">
+                      সকাল ৬:০০ – ৭:৩০
+                    </span>
+                  </div>
+                  <p class="text-xs sm:text-sm text-slate-600">
+                    <strong class="text-slate-800">বিষয়:</strong> ইংরেজি ১ম + ২য়, গণিত, বিজ্ঞান/বা. ও বি.
+                  </p>
+                </div>
+
+                <!-- ৯ম ও ১০ম শ্রেণি -->
+                <div class="p-3.5 rounded-xl bg-academy-50/70 border border-academy-200">
+                  <div class="flex flex-wrap items-center justify-between gap-1 mb-1.5">
+                    <h3 class="font-bold text-academy-900">৯ম ও ১০ম শ্রেণি</h3>
+                    <span class="text-xs font-bold text-amber-900 bg-amber-100 px-2.5 py-0.5 rounded-full">
+                      সকাল ও বিকাল ২ ব্যাচ
+                    </span>
+                  </div>
+                  <ul class="space-y-1.5 text-xs sm:text-sm text-slate-700">
+                    <li>
+                      <strong class="text-academy-900">সকাল ৭:৩০ – ৯:৩০:</strong> ইংরেজি ১ম + ২য়, গণিত
+                    </li>
+                    <li>
+                      <strong class="text-academy-900">বিকাল ৫:৩০ – সন্ধ্যা ৭:০০:</strong> রসায়ন / পদার্থ + জীব / বা. ও বি.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="pt-1 flex items-center justify-between text-xs text-slate-500">
+                <span>প্রতিষ্ঠিত: ২০১৯ • রণচণ্ডী চতুর পাড়া</span>
+                <a href="#admission" class="font-bold text-emeraldEdu-700 hover:underline">ভর্তি হতে ক্লিক করুন →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ২. ক্লাস ও রুটিন সেকশন -->
+    <section id="classes" class="py-16 sm:py-24 bg-white border-b border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-12">
+          <div class="max-w-2xl space-y-2.5">
+            <span class="inline-block text-xs sm:text-sm font-bold uppercase tracking-wider text-emeraldEdu-700">
+              পাঠদান সময়সূচি ও বিষয় তালিকা
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-bold text-academy-900">
+              ক্লাস ও রুটিন
+            </h2>
+            <p class="text-sm sm:text-base text-slate-600">
+              রোকন একাডেমির প্রতিটি শ্রেণির নির্ধারিত ব্যাচ সময় ও বিষয় নিচে দেওয়া হলো। শ্রেণি অনুযায়ী ফিল্টার করে আপনার ব্যাচ সহজেই খুঁজে নিন।
+            </p>
+          </div>
+
+          <!-- শ্রেণি ফিল্টার বাটনসমূহ -->
+          <div role="group" aria-label="শ্রেণি অনুযায়ী রুটিন ফিল্টার" class="flex flex-wrap gap-2">
+            <button
+              type="button"
+              data-class-filter="all"
+              class="class-filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-academy-800 text-white shadow-sm transition-all cursor-pointer"
+            >
+              সব শ্রেণি
+            </button>
+            <button
+              type="button"
+              data-class-filter="6"
+              class="class-filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all cursor-pointer"
+            >
+              ৬ষ্ঠ শ্রেণি
+            </button>
+            <button
+              type="button"
+              data-class-filter="7-8"
+              class="class-filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all cursor-pointer"
+            >
+              ৭ম ও ৮ম শ্রেণি
+            </button>
+            <button
+              type="button"
+              data-class-filter="9-10"
+              class="class-filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all cursor-pointer"
+            >
+              ৯ম ও ১০ম শ্রেণি
+            </button>
+          </div>
+        </div>
+
+        <!-- ব্যাচ কার্ড গ্রিড -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-7">
+          <!-- ৬ষ্ঠ শ্রেণি কার্ড -->
+          <article data-class-group="6" class="class-card rounded-2xl bg-slate-50 hover:bg-white p-6 border border-slate-200/90 hover:border-academy-300 hover:shadow-lg transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="px-3 py-1 rounded-full bg-emeraldEdu-100 text-emeraldEdu-800 text-xs font-bold">
+                  ৬ষ্ঠ শ্রেণি
+                </span>
+                <span class="text-xs font-bold text-academy-800 bg-academy-100 px-3 py-1 rounded-lg">
+                  বিকাল ৪:০০ – ৫:৩০
+                </span>
+              </div>
+              <h3 class="text-xl font-bold text-academy-900 mb-2">৬ষ্ঠ শ্রেণি — নিয়মিত ব্যাচ</h3>
+              <p class="text-sm text-slate-600 mb-4 leading-relaxed">
+                নতুন শ্রেণির পাঠ্যবইয়ের সাথে পরিচিতি, মৌলিক গাণিতিক ধারণা এবং ইংরেজি ও বিজ্ঞানের মজবুত ভিত্তি গঠনের ব্যাচ।
+              </p>
+              <div class="space-y-2 mb-5">
+                <p class="text-xs font-bold uppercase tracking-wider text-slate-500">পঠিত বিষয়সমূহ:</p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2.5 py-1 rounded-md bg-white border border-slate-200 text-xs font-semibold text-slate-700">ইংরেজি ১ম + ২য়</span>
+                  <span class="px-2.5 py-1 rounded-md bg-white border border-slate-200 text-xs font-semibold text-slate-700">গণিত</span>
+                  <span class="px-2.5 py-1 rounded-md bg-white border border-slate-200 text-xs font-semibold text-slate-700">বিজ্ঞান/বা. ও বি.</span>
+                </div>
+              </div>
+            </div>
+            <div class="pt-4 border-t border-slate-200/80 flex items-center justify-between gap-2 text-xs sm:text-sm">
+              <span class="text-slate-700"><strong class="text-academy-900">সময়:</strong> বিকাল ৪:০০ – ৫:৩০</span>
+              <a href="#admission" data-select-class="৬ষ্ঠ শ্রেণি" class="quick-enroll-link font-bold text-emeraldEdu-700 hover:underline">
+                ভর্তি হন →
+              </a>
+            </div>
+          </article>
+
+          <!-- ৭ম ও ৮ম শ্রেণি কার্ড -->
+          <article data-class-group="7-8" class="class-card rounded-2xl bg-slate-50 hover:bg-white p-6 border border-slate-200/90 hover:border-academy-300 hover:shadow-lg transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="px-3 py-1 rounded-full bg-academy-100 text-academy-800 text-xs font-bold">
+                  ৭ম ও ৮ম শ্রেণি
+                </span>
+                <span class="text-xs font-bold text-emeraldEdu-800 bg-emeraldEdu-100 px-3 py-1 rounded-lg">
+                  সকাল ৬:০০ – ৭:৩০
+                </span>
+              </div>
+              <h3 class="text-xl font-bold text-academy-900 mb-2">৭ম ও ৮ম শ্রেণি — মর্নিং ব্যাচ</h3>
+              <p class="text-sm text-slate-600 mb-4 leading-relaxed">
+                সকালের শান্ত পরিবেশে গণিত, ইংরেজি ১ম ও ২য় এবং বিজ্ঞান/বাংলাদেশ ও বিশ্বপরিচয়ের নিয়মিত অনুশীলন ও পরীক্ষা।
+              </p>
+              <div class="space-y-2 mb-5">
+                <p class="text-xs font-bold uppercase tracking-wider text-slate-500">পঠিত বিষয়সমূহ:</p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2.5 py-1 rounded-md bg-white border border-slate-200 text-xs font-semibold text-slate-700">ইংরেজি ১ম + ২য়</span>
+                  <span class="px-2.5 py-1 rounded-md bg-white border border-slate-200 text-xs font-semibold text-slate-700">গণিত</span>
+                  <span class="px-2.5 py-1 rounded-md bg-white border border-slate-200 text-xs font-semibold text-slate-700">বিজ্ঞান/বা. ও বি.</span>
+                </div>
+              </div>
+            </div>
+            <div class="pt-4 border-t border-slate-200/80 flex items-center justify-between gap-2 text-xs sm:text-sm">
+              <span class="text-slate-700"><strong class="text-academy-900">সময়:</strong> সকাল ৬:০০ – ৭:৩০</span>
+              <a href="#admission" data-select-class="৭ম শ্রেণি" class="quick-enroll-link font-bold text-emeraldEdu-700 hover:underline">
+                ভর্তি হন →
+              </a>
+            </div>
+          </article>
+
+          <!-- ৯ম ও ১০ম শ্রেণি কার্ড -->
+          <article data-class-group="9-10" class="class-card rounded-2xl bg-slate-50 hover:bg-white p-6 border border-slate-200/90 hover:border-academy-300 hover:shadow-lg transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-bold">
+                  ৯ম ও ১০ম শ্রেণি
+                </span>
+                <span class="text-xs font-bold text-academy-800 bg-academy-100 px-3 py-1 rounded-lg">
+                  সকাল ও বিকাল ব্যাচ
+                </span>
+              </div>
+              <h3 class="text-xl font-bold text-academy-900 mb-2">৯ম ও ১০ম শ্রেণি — মাধ্যমিক প্রস্তুতি</h3>
+              <p class="text-sm text-slate-600 mb-4 leading-relaxed">
+                সকালের ব্যাচে ইংরেজি ও গণিত এবং বিকেলের ব্যাচে রসায়ন/পদার্থ + জীব/বা. ও বি. বিষয়ের সুনির্দিষ্ট পাঠদান ও মডেল টেস্ট।
+              </p>
+              <div class="space-y-2.5 mb-5 text-xs sm:text-sm">
+                <div class="p-3 rounded-xl bg-white border border-slate-200">
+                  <p class="font-bold text-academy-900">সকাল ৭:৩০ – ৯:৩০</p>
+                  <p class="text-slate-600 mt-0.5">বিষয়: ইংরেজি ১ম + ২য়, গণিত</p>
+                </div>
+                <div class="p-3 rounded-xl bg-white border border-slate-200">
+                  <p class="font-bold text-emeraldEdu-800">বিকাল ৫:৩০ – সন্ধ্যা ৭:০০</p>
+                  <p class="text-slate-600 mt-0.5">বিষয়: রসায়ন / পদার্থ + জীব / বা. ও বি.</p>
+                </div>
+              </div>
+            </div>
+            <div class="pt-4 border-t border-slate-200/80 flex items-center justify-between gap-2 text-xs sm:text-sm">
+              <span class="text-slate-700"><strong class="text-academy-900">ব্যাচ:</strong> সকাল ও বিকাল</span>
+              <a href="#admission" data-select-class="৯ম শ্রেণি" class="quick-enroll-link font-bold text-emeraldEdu-700 hover:underline">
+                ভর্তি হন →
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- সম্পূর্ণ রুটিন টেবিল -->
+        <div class="mt-12 rounded-2xl bg-slate-50 border border-slate-200/90 overflow-hidden shadow-xs">
+          <div class="px-6 py-4 bg-academy-900 text-white flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+            <h3 class="text-base sm:text-lg font-bold">রোকন একাডেমি — নির্ধারিত ক্লাস রুটিন তালিকা</h3>
+            <span class="text-xs text-emeraldEdu-300 font-medium">রণচণ্ডী চতুর পাড়া • ৬ষ্ঠ – ১০ম শ্রেণি</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-sm">
+              <thead>
+                <tr class="bg-slate-100 text-slate-800 border-b border-slate-200">
+                  <th class="py-3.5 px-4 sm:px-6 font-bold">শ্রেণি</th>
+                  <th class="py-3.5 px-4 sm:px-6 font-bold">ব্যাচের সময়</th>
+                  <th class="py-3.5 px-4 sm:px-6 font-bold">বিষয়সমূহ</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 bg-white text-slate-700">
+                <tr>
+                  <td class="py-3.5 px-4 sm:px-6 font-bold text-academy-900">৬ষ্ঠ শ্রেণি</td>
+                  <td class="py-3.5 px-4 sm:px-6 font-semibold text-emeraldEdu-700">বিকাল ৪:০০ – ৫:৩০</td>
+                  <td class="py-3.5 px-4 sm:px-6">ইংরেজি ১ম + ২য়, গণিত, বিজ্ঞান/বা. ও বি.</td>
+                </tr>
+                <tr>
+                  <td class="py-3.5 px-4 sm:px-6 font-bold text-academy-900">৭ম ও ৮ম শ্রেণি</td>
+                  <td class="py-3.5 px-4 sm:px-6 font-semibold text-academy-800">সকাল ৬:০০ – ৭:৩০</td>
+                  <td class="py-3.5 px-4 sm:px-6">ইংরেজি ১ম + ২য়, গণিত, বিজ্ঞান/বা. ও বি.</td>
+                </tr>
+                <tr>
+                  <td class="py-3.5 px-4 sm:px-6 font-bold text-academy-900">৯ম ও ১০ম শ্রেণি (সকালের ব্যাচ)</td>
+                  <td class="py-3.5 px-4 sm:px-6 font-semibold text-academy-800">সকাল ৭:৩০ – ৯:৩০</td>
+                  <td class="py-3.5 px-4 sm:px-6">ইংরেজি ১ম + ২য়, গণিত</td>
+                </tr>
+                <tr>
+                  <td class="py-3.5 px-4 sm:px-6 font-bold text-academy-900">৯ম ও ১০ম শ্রেণি (বিকেলের ব্যাচ)</td>
+                  <td class="py-3.5 px-4 sm:px-6 font-semibold text-emeraldEdu-700">বিকাল ৫:৩০ – সন্ধ্যা ৭:০০</td>
+                  <td class="py-3.5 px-4 sm:px-6">রসায়ন / পদার্থ + জীব / বা. ও বি.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ৩. নোটস ও সাজেশন রিডার সেকশন -->
+    <section id="notes" class="py-16 sm:py-24 bg-slate-50 border-b border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10 space-y-2.5">
+          <span class="inline-block text-xs sm:text-sm font-bold uppercase tracking-wider text-academy-700">
+            পাঠ্য নোটস ও পরীক্ষার সাজেশন
+          </span>
+          <h2 class="text-2xl sm:text-4xl font-bold text-academy-900">
+            নোটস ও সাজেশন
+          </h2>
+          <p class="text-sm sm:text-base text-slate-600">
+            ৬ষ্ঠ থেকে ১০ম শ্রেণির ইংরেজি গ্রামার, গণিত, পদার্থ, রসায়ন, জীববিজ্ঞান এবং সাধারণ বিজ্ঞান/বা. ও বি. বিষয়ের নমুনা নোটস ও সাজেশন পড়ুন।
+          </p>
+        </div>
+
+        <!-- নোটস ক্যাটাগরি ফিল্টার ট্যাব -->
+        <div role="tablist" aria-label="নোটস ও সাজেশনের বিভাগ" class="flex flex-wrap justify-center gap-2 mb-8">
+          <button
+            type="button"
+            role="tab"
+            aria-selected="true"
+            data-note-tab="all"
+            class="note-tab-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-academy-800 text-white shadow-sm transition-all cursor-pointer"
+          >
+            সব নোটস ও সাজেশন
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-note-tab="6-8"
+            class="note-tab-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition-all cursor-pointer"
+          >
+            ৬ষ্ঠ – ৮ম শ্রেণি
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-note-tab="9-10"
+            class="note-tab-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition-all cursor-pointer"
+          >
+            ৯ম – ১০ম শ্রেণি
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-note-tab="english"
+            class="note-tab-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition-all cursor-pointer"
+          >
+            ইংরেজি ১ম ও ২য়
+          </button>
+        </div>
+
+        <!-- নোটস কার্ড গ্রিড -->
+        <div id="notes-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+        <!-- শিক্ষক ও অ্যাডমিনদের জন্য PDF/Drive সংযোগ নোট -->
+        <div class="mt-10 rounded-2xl bg-emeraldEdu-50 border border-emeraldEdu-200 p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
+          <div class="w-11 h-11 rounded-xl bg-emeraldEdu-600 text-white flex items-center justify-center font-bold text-xs shrink-0">
+            PDF/DRIVE
+          </div>
+          <div class="text-sm text-slate-700 leading-relaxed font-bengali">
+            <p class="font-bold text-emeraldEdu-800 mb-1">নোটস ও সাজেশন আপডেট গাইড:</p>
+            <p>
+              ভবিষ্যতে প্রতিটি বিষয়ের পূর্ণাঙ্গ <strong>PDF</strong> বা <strong>Google Drive</strong> ফাইল যুক্ত করতে স্ক্রিপ্টের <code class="px-1.5 py-0.5 rounded bg-white border border-emeraldEdu-200 text-xs font-mono">NOTES_DATA</code> তালিকায় সংশ্লিষ্ট নোটের <code class="px-1.5 py-0.5 rounded bg-white border border-emeraldEdu-200 text-xs font-mono">driveUrl</code> লিংকটি বসিয়ে দিলেই মডালে সরাসরি ডাউনলোড/ওপেন বাটন সক্রিয় হবে।
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ৪. ছবি ও গ্যালারি সেকশন -->
+    <section id="gallery" class="py-16 sm:py-24 bg-white border-b border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+          <div class="space-y-2.5 max-w-2xl">
+            <span class="inline-block text-xs sm:text-sm font-bold uppercase tracking-wider text-emeraldEdu-700">
+              একাডেমির কার্যক্রম ও প্রচারণা
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-bold text-academy-900">
+              ছবি ও গ্যালারি
+            </h2>
+            <p class="text-sm sm:text-base text-slate-600">
+              ক্লাসরুম, স্টাডি নোটস, নোটিশ এবং ব্যানার/ইভেন্টের ছবি দেখুন। প্রয়োজনে একাডেমির ওয়াটারমার্ক টগল করে যেকোনো ছবি বড় করে দেখা যাবে।
+            </p>
+          </div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center gap-3">
+            <!-- গ্যালারি ক্যাটাগরি ফিল্টার -->
+            <div role="group" aria-label="গ্যালারি ক্যাটাগরি" class="flex flex-wrap gap-2">
+              <button
+                type="button"
+                data-gallery-filter="all"
+                class="gallery-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-academy-800 text-white transition-all cursor-pointer"
+              >
+                সব ছবি
+              </button>
+              <button
+                type="button"
+                data-gallery-filter="classroom"
+                class="gallery-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all cursor-pointer"
+              >
+                ক্লাসরুম
+              </button>
+              <button
+                type="button"
+                data-gallery-filter="notes"
+                class="gallery-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all cursor-pointer"
+              >
+                স্টাডি নোটস
+              </button>
+              <button
+                type="button"
+                data-gallery-filter="notices"
+                class="gallery-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all cursor-pointer"
+              >
+                নোটিশ
+              </button>
+              <button
+                type="button"
+                data-gallery-filter="banners"
+                class="gallery-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all cursor-pointer"
+              >
+                ব্যানার ও ইভেন্ট
+              </button>
+            </div>
+
+            <!-- ওয়াটারমার্ক টগল বাটন -->
+            <button
+              type="button"
+              id="watermark-toggle-btn"
+              aria-pressed="true"
+              class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emeraldEdu-50 text-emeraldEdu-800 border border-emeraldEdu-200 hover:bg-emeraldEdu-100 transition-colors cursor-pointer shrink-0"
+            >
+              ওয়াটারমার্ক: চালু
+            </button>
+          </div>
+        </div>
+
+        <!-- গ্যালারি কার্ড গ্রিড -->
+        <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ৫. অনলাইন ভর্তি ফর্ম ও রসিদ সেকশন -->
+    <section id="admission" class="py-16 sm:py-24 bg-slate-50">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div id="admission-heading-block" class="text-center max-w-2xl mx-auto mb-10 space-y-2.5">
+          <span class="inline-block text-xs sm:text-sm font-bold uppercase tracking-wider text-emeraldEdu-700">
+            নতুন শিক্ষার্থী ভর্তি কার্যক্রম
+          </span>
+          <h2 class="text-2xl sm:text-4xl font-bold text-academy-900">
+            অনলাইন ভর্তি ফর্ম
+          </h2>
+          <p class="text-sm sm:text-base text-slate-600">
+            ৬ষ্ঠ থেকে ১০ম শ্রেণিতে ভর্তির জন্য নিচের ফর্মটি পূরণ করুন। শ্রেণি নির্বাচন করলে স্বয়ংক্রিয়ভাবে নির্ধারিত ব্যাচের সময় ও বিষয় প্রদর্শিত হবে।
+          </p>
+        </div>
+
+        <div id="admission-form-card" class="rounded-2xl bg-white p-6 sm:p-10 border border-slate-200/90 shadow-lg shadow-slate-200/50">
+          <!-- ভ্যালিডেশন ত্রুটি বার্তা -->
+          <div
+            id="admission-error"
+            role="alert"
+            class="hidden mb-6 p-4 rounded-xl bg-rose-50 border border-rose-200 text-rose-800 text-sm font-medium"
+          ></div>
+
+          <form id="admission-form" novalidate class="space-y-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <!-- শিক্ষার্থীর নাম -->
+              <div>
+                <label for="student-name" class="block text-sm font-bold text-slate-700 mb-1.5">
+                  শিক্ষার্থীর নাম <span class="text-rose-600">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="student-name"
+                  name="studentName"
+                  required
+                  placeholder="শিক্ষার্থীর পূর্ণ নাম লিখুন"
+                  class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 placeholder-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-academy-700 focus:border-academy-700 transition-all"
+                />
+              </div>
+
+              <!-- অভিভাবকের নাম -->
+              <div>
+                <label for="guardian-name" class="block text-sm font-bold text-slate-700 mb-1.5">
+                  অভিভাবকের নাম <span class="text-rose-600">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="guardian-name"
+                  name="guardianName"
+                  required
+                  placeholder="পিতা বা মাতার নাম লিখুন"
+                  class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 placeholder-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-academy-700 focus:border-academy-700 transition-all"
+                />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <!-- শ্রেণি নির্বাচন (৬ষ্ঠ - ১০ম) -->
+              <div>
+                <label for="student-class" class="block text-sm font-bold text-slate-700 mb-1.5">
+                  শ্রেণি নির্বাচন করুন <span class="text-rose-600">*</span>
+                </label>
+                <select
+                  id="student-class"
+                  name="studentClass"
+                  required
+                  class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-academy-700 focus:border-academy-700 transition-all"
+                >
+                  <option value="">-- শ্রেণি নির্বাচন করুন --</option>
+                  <option value="৬ষ্ঠ শ্রেণি">৬ষ্ঠ শ্রেণি</option>
+                  <option value="৭ম শ্রেণি">৭ম শ্রেণি</option>
+                  <option value="৮ম শ্রেণি">৮ম শ্রেণি</option>
+                  <option value="৯ম শ্রেণি">৯ম শ্রেণি</option>
+                  <option value="১০ম শ্রেণি">১০ম শ্রেণি</option>
+                </select>
+              </div>
+
+              <!-- মোবাইল নম্বর -->
+              <div>
+                <label for="mobile-number" class="block text-sm font-bold text-slate-700 mb-1.5">
+                  মোবাইল নম্বর <span class="text-rose-600">*</span>
+                </label>
+                <input
+                  type="tel"
+                  id="mobile-number"
+                  name="mobileNumber"
+                  required
+                  placeholder="যেমন: 017XXXXXXXX"
+                  class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 placeholder-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-academy-700 focus:border-academy-700 transition-all"
+                />
+              </div>
+            </div>
+
+            <!-- নির্বাচিত শ্রেণির ডাইনামিক ব্যাচ সময় ও বিষয় প্রিভিউ -->
+            <div id="dynamic-batch-box" class="rounded-2xl bg-academy-50 border border-academy-200 p-4 sm:p-5 space-y-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-academy-800">
+                  নির্বাচিত শ্রেণির ব্যাচ সময়সূচি ও বিষয়
+                </span>
+                <span id="dynamic-batch-tag" class="px-2.5 py-0.5 rounded-full bg-white text-academy-900 text-xs font-bold border border-academy-200">
+                  শ্রেণি নির্বাচন করুন
+                </span>
+              </div>
+              <div id="dynamic-batch-details" class="text-sm text-slate-700 leading-relaxed">
+                উপর থেকে ৬ষ্ঠ থেকে ১০ম শ্রেণির যেকোনো একটি শ্রেণি নির্বাচন করলে সেই শ্রেণির সঠিক সময় ও বিষয় এখানে দেখা যাবে।
+              </div>
+            </div>
+
+            <!-- পূর্ববর্তী স্কুল / মন্তব্য -->
+            <div>
+              <label for="previous-school-note" class="block text-sm font-bold text-slate-700 mb-1.5">
+                পূর্ববর্তী স্কুল / মন্তব্য
+              </label>
+              <textarea
+                id="previous-school-note"
+                name="previousSchoolNote"
+                rows="3"
+                placeholder="পূর্ববর্তী স্কুলের নাম বা পছন্দের বিষয়/ব্যাচ সম্পর্কে কোনো মন্তব্য থাকলে লিখুন..."
+                class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 placeholder-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-academy-700 focus:border-academy-700 transition-all"
+              ></textarea>
+            </div>
+
+            <div class="pt-2 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+              <div class="text-xs text-slate-600 space-y-0.5">
+                <p>ভর্তি সংক্রান্ত সহায়তা: <strong>01309401992</strong> অথবা <strong>01332373390</strong></p>
+                <p>ঠিকানা: রণচণ্ডী চতুর পাড়া</p>
+              </div>
+              <button
+                type="submit"
+                class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-academy-800 hover:bg-academy-900 text-white font-bold text-base shadow-md transition-all cursor-pointer"
+              >
+                ভর্তি আবেদন জমা দিন
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- ভর্তি নিশ্চিতকরণ রসিদ / স্লিপ (প্রিন্ট ও ভিউযোগ্য) -->
+        <div
+          id="admission-receipt"
+          aria-live="polite"
+          class="hidden mt-8 rounded-2xl border-2 border-emeraldEdu-600 bg-white p-6 sm:p-8 shadow-xl space-y-6"
+        >
+          <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4 border-b-2 border-slate-100 pb-5">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-emeraldEdu-100 text-emeraldEdu-800 text-xs font-bold mb-1.5">
+                ✓ ভর্তি আবেদন গৃহীত হয়েছে
+              </span>
+              <h3 class="text-xl sm:text-2xl font-bold text-academy-900">
+                রোকন একাডেমি — ভর্তি আবেদন স্লিপ / রসিদ
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
+                “শিক্ষাই জাতির মেরুদণ্ড” • ঠিকানা: রণচণ্ডী চতুর পাড়া • প্রতিষ্ঠিত ২০১৯
+              </p>
+            </div>
+            <div class="text-left sm:text-right bg-slate-50 px-4 py-2.5 rounded-xl border border-slate-200">
+              <p class="text-[11px] font-semibold text-slate-500">আবেদন নম্বর</p>
+              <p id="receipt-id" class="text-base font-bold text-academy-900 font-mono"></p>
+              <p id="receipt-date" class="text-xs text-slate-600 mt-0.5"></p>
+            </div>
+          </div>
+
+          <dl class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+            <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200/80">
+              <dt class="text-xs text-slate-500 font-medium">শিক্ষার্থীর নাম</dt>
+              <dd id="receipt-student-name" class="font-bold text-slate-900 text-base mt-0.5"></dd>
+            </div>
+            <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200/80">
+              <dt class="text-xs text-slate-500 font-medium">অভিভাবকের নাম</dt>
+              <dd id="receipt-guardian-name" class="font-bold text-slate-900 text-base mt-0.5"></dd>
+            </div>
+            <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200/80">
+              <dt class="text-xs text-slate-500 font-medium">নির্বাচিত শ্রেণি</dt>
+              <dd id="receipt-class" class="font-bold text-emeraldEdu-800 text-base mt-0.5"></dd>
+            </div>
+            <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200/80">
+              <dt class="text-xs text-slate-500 font-medium">শিক্ষার্থীর / অভিভাবকের মোবাইল নম্বর</dt>
+              <dd id="receipt-mobile" class="font-bold text-slate-900 text-base font-mono mt-0.5"></dd>
+            </div>
+            <div class="sm:col-span-2 bg-academy-50/70 p-4 rounded-xl border border-academy-200">
+              <dt class="text-xs font-bold text-academy-900 mb-1">নির্ধারিত ব্যাচের সময় ও বিষয়সমূহ</dt>
+              <dd id="receipt-schedule" class="text-sm text-slate-800 leading-relaxed"></dd>
+            </div>
+            <div class="sm:col-span-2 bg-slate-50 p-3.5 rounded-xl border border-slate-200/80">
+              <dt class="text-xs text-slate-500 font-medium">পূর্ববর্তী স্কুল / মন্তব্য</dt>
+              <dd id="receipt-note" class="font-medium text-slate-800 mt-0.5"></dd>
+            </div>
+          </dl>
+
+          <div class="rounded-xl bg-emeraldEdu-50 border border-emeraldEdu-200 p-4 text-xs sm:text-sm text-slate-700 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <strong class="text-emeraldEdu-900">একাডেমি যোগাযোগ নম্বর:</strong>
+              <span class="font-mono font-bold text-slate-900 ml-1">01309401992</span>,
+              <span class="font-mono font-bold text-slate-900 ml-1">01332373390</span>
+            </div>
+            <span class="text-xs text-slate-600">ঠিকানা: রণচণ্ডী চতুর পাড়া</span>
+          </div>
+
+          <div id="receipt-actions" class="flex flex-wrap items-center justify-between gap-3 pt-1">
+            <button
+              type="button"
+              id="print-receipt-btn"
+              class="px-5 py-2.5 rounded-xl bg-academy-800 hover:bg-academy-900 text-white text-sm font-bold shadow-xs transition-colors cursor-pointer"
+            >
+              🖨️ রসিদ প্রিন্ট করুন
+            </button>
+            <button
+              type="button"
+              id="new-admission-btn"
+              class="px-5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-academy-900 border border-slate-300 text-sm font-semibold transition-colors cursor-pointer"
+            >
+              নতুন আবেদন করুন
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ফুটার -->
+  <footer class="bg-academy-900 text-slate-300 pt-14 pb-8 border-t border-academy-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-white/10">
+        <!-- একাডেমি পরিচিতি -->
+        <div class="md:col-span-5 space-y-3">
+          <div class="flex items-center gap-2.5">
+            <span class="w-9 h-9 rounded-xl bg-emeraldEdu-500 text-slate-950 font-bold flex items-center justify-center text-base">
+              র
+            </span>
+            <h2 class="text-xl font-bold text-white">রোকন একাডেমি</h2>
+          </div>
+          <p class="text-emeraldEdu-400 font-semibold text-sm">“শিক্ষাই জাতির মেরুদণ্ড”</p>
+          <p class="text-sm text-slate-300 leading-relaxed font-bengali">
+            ২০১৯ সালে প্রতিষ্ঠিত রোকন একাডেমি (৭ম বর্ষে) রণচণ্ডী চতুর পাড়ায় ৬ষ্ঠ থেকে ১০ম শ্রেণির শিক্ষার্থীদের জন্য মানসম্মত প্রাইভেট পাঠদান, নোটস ও নিয়মিত পরীক্ষার মাধ্যমে সাফল্যের পথ তৈরি করে চলেছে।
+          </p>
+        </div>
+
+        <!-- কুইক লিংকস -->
+        <div class="md:col-span-3 space-y-3">
+          <h3 class="text-white font-bold text-base">কুইক লিংকস</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#home" class="hover:text-emeraldEdu-400 transition-colors">মূল পাতা</a></li>
+            <li><a href="#classes" class="hover:text-emeraldEdu-400 transition-colors">ক্লাস ও রুটিন</a></li>
+            <li><a href="#notes" class="hover:text-emeraldEdu-400 transition-colors">নোটস ও সাজেশন</a></li>
+            <li><a href="#gallery" class="hover:text-emeraldEdu-400 transition-colors">ছবি ও গ্যালারি</a></li>
+            <li><a href="#admission" class="hover:text-emeraldEdu-400 transition-colors">অনলাইন ভর্তি</a></li>
+          </ul>
+        </div>
+
+        <!-- ঠিকানা ও ফোন নম্বর -->
+        <div class="md:col-span-4 space-y-3">
+          <h3 class="text-white font-bold text-base">যোগাযোগ ও ঠিকানা</h3>
+          <div class="space-y-2.5 text-sm text-slate-300">
+            <p><strong class="text-white">ঠিকানা:</strong> রণচণ্ডী চতুর পাড়া</p>
+            <p><strong class="text-white">শ্রেণিসমূহ:</strong> ৬ষ্ঠ শ্রেণি থেকে ১০ম শ্রেণি (প্রতিষ্ঠিত ২০১৯ • ৭ম বর্ষ)</p>
+            <div class="pt-1 space-y-1.5">
+              <p class="text-white font-semibold">যোগাযোগ নম্বর:</p>
+              <div class="flex flex-wrap items-center gap-2">
+                <a href="tel:01309401992" class="px-3 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-emeraldEdu-300 font-mono font-bold transition-colors">
+                  01309401992
+                </a>
+                <a href="tel:01332373390" class="px-3 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-emeraldEdu-300 font-mono font-bold transition-colors">
+                  01332373390
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+        <p>© <span id="footer-year"></span> রোকন একাডেমি, রণচণ্ডী চতুর পাড়া। সর্বস্বত্ব সংরক্ষিত।</p>
+        <p>“শিক্ষাই জাতির মেরুদণ্ড”</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- কপি নিশ্চিতকরণ টোস্ট নোটিফিকেশন -->
+  <div
+    id="copy-toast"
+    role="status"
+    aria-live="polite"
+    class="hidden fixed bottom-5 right-5 z-50 px-4 py-3 rounded-xl bg-academy-900 text-white text-sm font-semibold shadow-2xl border border-emeraldEdu-500/50"
+  ></div>
+
+  <!-- নোটস ও সাজেশন রিডার মডাল -->
+  <div
+    id="note-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="note-modal-title"
+    class="hidden fixed inset-0 z-50 overflow-y-auto bg-slate-950/70 backdrop-blur-xs p-4 sm:p-6"
+  >
+    <div class="min-h-full flex items-center justify-center">
+      <div class="w-full max-w-2xl rounded-2xl bg-white text-slate-800 shadow-2xl border border-slate-200 overflow-hidden">
+        <div class="px-6 py-4 bg-academy-900 text-white flex items-start justify-between gap-4">
+          <div>
+            <span id="note-modal-badge" class="inline-block px-2.5 py-0.5 rounded-full bg-emeraldEdu-500 text-slate-950 text-xs font-bold mb-1"></span>
+            <h3 id="note-modal-title" class="text-lg sm:text-xl font-bold leading-snug"></h3>
+          </div>
+          <button
+            type="button"
+            id="close-note-modal"
+            aria-label="নোটস রিডার বন্ধ করুন"
+            class="p-2 rounded-xl text-slate-300 hover:text-white hover:bg-white/10 transition-colors cursor-pointer shrink-0"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <div id="note-modal-body" class="p-6 sm:p-7 space-y-4 text-sm sm:text-base text-slate-700 leading-relaxed font-bengali max-h-[65vh] overflow-y-auto"></div>
+
+        <div class="px-6 py-4 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
+          <span id="note-modal-drive-hint" class="text-xs text-slate-500"></span>
+          <div class="flex items-center gap-2">
+            <a
+              id="note-modal-drive-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="hidden px-4 py-2 rounded-xl bg-emeraldEdu-600 hover:bg-emeraldEdu-700 text-white text-sm font-semibold transition-colors"
+            >
+              PDF / Drive খুলুন
+            </a>
+            <button
+              type="button"
+              id="done-note-modal"
+              class="px-5 py-2 rounded-xl bg-academy-800 hover:bg-academy-900 text-white text-sm font-semibold transition-colors cursor-pointer"
+            >
+              বন্ধ করুন
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- গ্যালারি লাইটবক্স মডাল -->
+  <div
+    id="lightbox-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    class="hidden fixed inset-0 z-50 overflow-y-auto bg-slate-950/85 backdrop-blur-xs p-4 sm:p-6"
+  >
+    <div class="min-h-full flex items-center justify-center">
+      <div class="w-full max-w-3xl rounded-2xl bg-slate-900 text-white border border-white/15 shadow-2xl overflow-hidden">
+        <div class="px-5 py-4 flex items-center justify-between gap-4 border-b border-white/10">
+          <div>
+            <span id="lightbox-category" class="text-xs font-bold uppercase tracking-wider text-emeraldEdu-400"></span>
+            <h3 id="lightbox-title" class="text-lg sm:text-xl font-bold text-white"></h3>
+          </div>
+          <button
+            type="button"
+            id="close-lightbox"
+            aria-label="ছবি বন্ধ করুন"
+            class="p-2 rounded-xl text-slate-300 hover:text-white hover:bg-white/10 transition-colors cursor-pointer"
+          >
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <div id="lightbox-artwork" class="w-full bg-slate-950 flex items-center justify-center p-4 sm:p-6"></div>
+
+        <div class="px-6 py-4 bg-slate-900 border-t border-white/10">
+          <p id="lightbox-caption" class="text-sm sm:text-base text-slate-300 leading-relaxed font-bengali"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- মূল জাভাস্ক্রিপ্ট লজিক -->
+  <script>
+    (function () {
+      'use strict';
+
+      // ফুটারে বর্তমান সাল আপডেট
+      const footerYear = document.getElementById('footer-year');
+      if (footerYear) {
+        footerYear.textContent = new Date().getFullYear();
+      }
+
+      // ==========================================
+      // ফোন নম্বর কপি ও টোস্ট বার্তা হেল্পার
+      // ==========================================
+      const copyToast = document.getElementById('copy-toast');
+      let toastTimer = null;
+
+      function showToast(message) {
+        if (!copyToast) return;
+        copyToast.textContent = message;
+        copyToast.classList.remove('hidden');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          copyToast.classList.add('hidden');
+        }, 2600);
+      }
+
+      document.querySelectorAll('.copy-phone-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const phone = btn.getAttribute('data-copy-phone') || '';
+          if (!phone) return;
+          try {
+            const tempInput = document.createElement('input');
+            tempInput.value = phone;
+            tempInput.setAttribute('readonly', '');
+            tempInput.style.position = 'absolute';
+            tempInput.style.left = '-9999px';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            showToast(`নম্বর ${phone} কপি করা হয়েছে`);
+          } catch (err) {
+            showToast(`নম্বর: ${phone}`);
+          }
+        });
+      });
+
+      // ==========================================
+      // মোবাইল নেভিগেশন মেনু
+      // ==========================================
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const hamburgerOpen = document.getElementById('hamburger-open');
+      const hamburgerClose = document.getElementById('hamburger-close');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      function toggleMobileMenu(forceState) {
+        if (!mobileMenu || !mobileMenuBtn) return;
+        const currentlyHidden = mobileMenu.classList.contains('hidden');
+        const nextOpen = typeof forceState === 'boolean' ? forceState : currentlyHidden;
+
+        mobileMenu.classList.toggle('hidden', !nextOpen);
+        mobileMenuBtn.setAttribute('aria-expanded', String(nextOpen));
+        if (hamburgerOpen) hamburgerOpen.classList.toggle('hidden', nextOpen);
+        if (hamburgerClose) hamburgerClose.classList.toggle('hidden', !nextOpen);
+      }
+
+      if (mobileMenuBtn) {
+        mobileMenuBtn.addEventListener('click', function () {
+          toggleMobileMenu();
+        });
+      }
+
+      mobileLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          toggleMobileMenu(false);
+        });
+      });
+
+      // ==========================================
+      // ক্লাস ও রুটিন ফিল্টার
+      // ==========================================
+      const classFilterBtns = document.querySelectorAll('.class-filter-btn');
+      const classCards = document.querySelectorAll('.class-card');
+
+      classFilterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const selectedFilter = btn.getAttribute('data-class-filter') || 'all';
+
+          classFilterBtns.forEach(function (b) {
+            const active = b === btn;
+            b.classList.toggle('bg-academy-800', active);
+            b.classList.toggle('text-white', active);
+            b.classList.toggle('shadow-sm', active);
+            b.classList.toggle('bg-slate-100', !active);
+            b.classList.toggle('text-slate-700', !active);
+          });
+
+          classCards.forEach(function (card) {
+            const group = card.getAttribute('data-class-group') || '';
+            const matches = selectedFilter === 'all' || group === selectedFilter;
+            card.classList.toggle('hidden', !matches);
+          });
+        });
+      });
+
+      // ==========================================
+      // নোটস ও সাজেশন ডেটা এবং মডাল রিডার
+      // ==========================================
+      const NOTES_DATA = [
+        {
+          id: 'note-6-math-sci',
+          category: '6-8',
+          badge: '৬ষ্ঠ শ্রেণি • গণিত ও বিজ্ঞান/বা. ও বি.',
+          title: '৬ষ্ঠ শ্রেণি: মৌলিক গণিত, সাধারণ বিজ্ঞান ও বা. ও বি. সাজেশন',
+          summary: 'বিকাল ৪:০০ – ৫:৩০ ব্যাচের জন্য পাটিগণিত, বীজগণিত ও পাঠ্যবইয়ের গুরুত্বপূর্ণ প্রশ্নাবলির সংক্ষিপ্ত গাইড।',
+          driveUrl: '',
+          sections: [
+            'গণিত অংশ: ভগ্নাংশ, দশমিক সংখ্যা এবং সরল সমীকরণের ধাপগুলো পরিষ্কারভাবে সাজিয়ে সমাধান করার নিয়ম অনুশীলন করুন।',
+            'বিজ্ঞান ও বা. ও বি. অংশ: দৈনন্দিন জীবনের পরিমাপ, পরিবেশ ও বাংলাদেশের সমাজব্যবস্থার মূল ধারণাগুলো সহজ ভাষায় তৈরি করা হয়েছে।',
+            'পরীক্ষার প্রস্তুতি: প্রতিটি অধ্যায় শেষে সংক্ষিপ্ত প্রশ্ন ও শূন্যস্থান পূরণ নিয়মিত চর্চা করুন।'
+          ]
+        },
+        {
+          id: 'note-7-8-math-bgs',
+          category: '6-8',
+          badge: '৭ম ও ৮ম শ্রেণি • গণিত ও বিজ্ঞান/বা. ও বি.',
+          title: '৭ম ও ৮ম শ্রেণি: বীজগণিত, জ্যামিতি ও বা. ও বি. নোটস',
+          summary: 'সকাল ৬:০০ – ৭:৩০ ব্যাচের জন্য সূত্রাবলি, জ্যামিতিক উপপাদ্য ও সৃজনশীল প্রস্তুতির নোটস।',
+          driveUrl: '',
+          sections: [
+            'বীজগণিত ও জ্যামিতি: বর্গ ও ঘনের সূত্র প্রয়োগ, সরল সহসমীকরণ এবং ত্রিভুজ ও চতুর্ভুজের জ্যামিতিক প্রমাণগুলো অনুশীলন করুন।',
+            'বিজ্ঞান ও বা. ও বি.: কোষ, উদ্ভিদ-প্রাণীর বৈশিষ্ট্য এবং ঐতিহাসিক ও সামাজিক প্রেক্ষাপটের মূল পয়েন্টগুলো ছক আকারে পড়ুন।',
+            'মর্নিং ব্যাচ টিপস: সকালে পড়া বিষয়গুলো রাতে ঘুমানোর আগে একবার চোখ বুলিয়ে নিলে দীর্ঘদিন মনে থাকে।'
+          ]
+        },
+        {
+          id: 'note-9-10-math',
+          category: '9-10',
+          badge: '৯ম ও ১০ম শ্রেণি • গণিত (সকাল ৭:৩০ – ৯:৩০)',
+          title: '৯ম ও ১০ম শ্রেণি: বীজগণিত, ত্রিকোণমিতি ও জ্যামিতি সাজেশন',
+          summary: 'সকালের ব্যাচের গণিত অংশের জন্য গুরুত্বপূর্ণ সূত্র, গাণিতিক সমস্যা ও সৃজনশীল অনুশীলন।',
+          driveUrl: '',
+          sections: [
+            'বীজগণিত ও সূচক-লগারিদম: সূচকের নিয়ম ও ধারার সমষ্টি নির্ণয়ের অংকগুলো নির্ভুলভাবে করার চর্চা করুন।',
+            'ত্রিকোণমিতি ও পরিমিতি: সূক্ষ্মকোণের ত্রিকোণমিতিক অনুপাত ও বৃত্ত/ঘনবস্তুর ক্ষেত্রফল-আয়তনের সূত্রগুলো হাতে লিখে অনুশীলন করুন।',
+            'পরীক্ষার কৌশল: প্রশ্নপত্রে প্রদত্ত শর্ত ও চিত্র ভালোভাবে বুঝে ধাপে ধাপে সমাধান লিখুন।'
+          ]
+        },
+        {
+          id: 'note-9-10-sci-group',
+          category: '9-10',
+          badge: '৯ম ও ১০ম শ্রেণি • রসায়ন / পদার্থ + জীব / বা. ও বি.',
+          title: '৯ম ও ১০ম শ্রেণি: পদার্থ, রসায়ন, জীব ও বা. ও বি. সাজেশন',
+          summary: 'বিকাল ৫:৩০ – সন্ধ্যা ৭:০০ ব্যাচের বিজ্ঞান ও সামাজিক বিজ্ঞানের গুরুত্বপূর্ণ টপিকসমূহ।',
+          driveUrl: '',
+          sections: [
+            'পদার্থ ও রসায়ন: গতি, বল, কাজ-ক্ষমতা-শক্তি এবং মৌলের পর্যায়বৃত্ত ধর্ম, যোজনী ও রাসায়নিক বিক্রিয়ার সমতা অনুশীলন করুন।',
+            'জীববিজ্ঞান ও বা. ও বি.: কোষ বিভাজন, সালোকসংশ্লেষণ, শ্বসন এবং বাংলাদেশের ইতিহাস ও অর্থনৈতিক প্রেক্ষাপটের মূল বিষয়গুলো পড়ুন।',
+            'উত্তর লেখার নিয়ম: সৃজনশীল প্রশ্নের (গ ও ঘ) উত্তরে সঠিক একক, সূত্র ও চিত্র ব্যবহার নিশ্চিত করুন।'
+          ]
+        },
+        {
+          id: 'note-eng-1st-2nd',
+          category: 'english',
+          badge: '৬ষ্ঠ – ১০ম শ্রেণি • ইংরেজি ১ম + ২য়',
+          title: 'ইংরেজি ১ম ও ২য়: Comprehension, Tense ও Right Form of Verbs',
+          summary: 'সকল শ্রেণির জন্য প্যাসেজ অনুধাবন, গ্রামারের নিয়মাবলি এবং রাইটিং পার্টের কাঠামো।',
+          driveUrl: '',
+          sections: [
+            'ইংরেজি ১ম পত্র: Seen ও Unseen passage-এর মূল ভাব বুঝে সঠিক তথ্য দিয়ে সংক্ষিপ্ত ও প্রশ্নোত্তর লেখার অভ্যাস করুন।',
+            'ইংরেজি ২য় পত্র: Tense, Right Form of Verbs, Narration, Voice ও Transformation-এর নিয়ম উদাহরণসহ চর্চা করুন।',
+            'ভোকাবুলারি: প্রতিদিন নতুন শব্দের বাংলা অর্থ, Synonym ও Antonym নোটবুকে সংরক্ষণ করুন।'
+          ]
+        },
+        {
+          id: 'note-eng-writing',
+          category: 'english',
+          badge: '৬ষ্ঠ – ১০ম শ্রেণি • ইংরেজি ২য় (Writing & Grammar)',
+          title: 'Paragraph, Composition, Application ও Dialogue গাইড',
+          summary: 'সহজ বাক্যগঠন ও সঠিক বানানে প্যারাগ্রাফ, অ্যাপ্লিকেশন এবং ডায়ালগ লেখার কার্যকর নিয়ম।',
+          driveUrl: '',
+          sections: [
+            'Paragraph ও Composition: Topic sentence দিয়ে শুরু করে মূল বিষয়বস্তু ও উপসংহার—এই তিন অংশে গুছিয়ে লিখুন।',
+            'Application ও Informal Letter: নির্ধারিত ফরম্যাট (Date, To, Subject, Salutation, Body, Complimentary close) ঠিক রেখে অনুশীলন করুন।',
+            'নিয়মিত চর্চা: সপ্তাহে অন্তত দুটি করে লেখা নিজ হাতে সম্পন্ন করে শিক্ষককে দেখান।'
+          ]
+        }
+      ];
+
+      const notesGrid = document.getElementById('notes-grid');
+      const noteTabBtns = document.querySelectorAll('.note-tab-btn');
+      const noteModal = document.getElementById('note-modal');
+      const noteModalBadge = document.getElementById('note-modal-badge');
+      const noteModalTitle = document.getElementById('note-modal-title');
+      const noteModalBody = document.getElementById('note-modal-body');
+      const noteModalDriveHint = document.getElementById('note-modal-drive-hint');
+      const noteModalDriveLink = document.getElementById('note-modal-drive-link');
+      const closeNoteModalBtn = document.getElementById('close-note-modal');
+      const doneNoteModalBtn = document.getElementById('done-note-modal');
+
+      function renderNotes(tabKey) {
+        if (!notesGrid) return;
+        const filtered = tabKey === 'all'
+          ? NOTES_DATA
+          : NOTES_DATA.filter(function (item) { return item.category === tabKey; });
+
+        notesGrid.innerHTML = filtered.map(function (note) {
+          return `
+            <article class="rounded-2xl bg-white p-6 border border-slate-200/90 hover:border-academy-300 shadow-xs hover:shadow-md transition-all flex flex-col justify-between">
+              <div>
+                <span class="inline-block px-3 py-1 rounded-full bg-academy-50 text-academy-800 text-xs font-bold mb-3">
+                  ${note.badge}
+                </span>
+                <h3 class="text-lg font-bold text-academy-900 mb-2 leading-snug">
+                  ${note.title}
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed mb-5 font-bengali">
+                  ${note.summary}
+                </p>
+              </div>
+
+              <div class="pt-4 border-t border-slate-100">
+                <button
+                  type="button"
+                  data-open-note="${note.id}"
+                  class="open-note-btn w-full py-2.5 px-4 rounded-xl bg-academy-800 hover:bg-academy-900 text-white text-sm font-semibold transition-colors cursor-pointer text-center"
+                >
+                  নোটস / সাজেশন পড়ুন
+                </button>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        document.querySelectorAll('.open-note-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const noteId = btn.getAttribute('data-open-note');
+            const selectedNote = NOTES_DATA.find(function (n) { return n.id === noteId; });
+            if (selectedNote) openNoteModal(selectedNote);
+          });
+        });
+      }
+
+      function openNoteModal(note) {
+        if (!noteModal || !noteModalTitle || !noteModalBody || !noteModalBadge) return;
+        noteModalBadge.textContent = note.badge;
+        noteModalTitle.textContent = note.title;
+        noteModalBody.innerHTML = note.sections.map(function (para, idx) {
+          return `
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+              <p class="text-xs font-bold text-academy-700 mb-1">পয়েন্ট ০${idx + 1}</p>
+              <p>${para}</p>
+            </div>
+          `;
+        }).join('');
+
+        if (noteModalDriveLink && noteModalDriveHint) {
+          if (note.driveUrl && note.driveUrl.trim() !== '') {
+            noteModalDriveLink.href = note.driveUrl;
+            noteModalDriveLink.classList.remove('hidden');
+            noteModalDriveHint.textContent = 'সম্পূর্ণ PDF / Drive ফাইল উপলব্ধ';
+          } else {
+            noteModalDriveLink.classList.add('hidden');
+            noteModalDriveHint.textContent = 'নমুনা সাজেশন রিডার • পরবর্তীতে PDF / Google Drive লিংক যুক্ত করা যাবে';
+          }
+        }
+
+        noteModal.classList.remove('hidden');
+        if (doneNoteModalBtn) doneNoteModalBtn.focus();
+      }
+
+      function closeNoteModal() {
+        if (noteModal) noteModal.classList.add('hidden');
+      }
+
+      noteTabBtns.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const tabKey = tab.getAttribute('data-note-tab') || 'all';
+          noteTabBtns.forEach(function (t) {
+            const isSelected = t === tab;
+            t.setAttribute('aria-selected', String(isSelected));
+            t.classList.toggle('bg-academy-800', isSelected);
+            t.classList.toggle('text-white', isSelected);
+            t.classList.toggle('shadow-sm', isSelected);
+            t.classList.toggle('bg-white', !isSelected);
+            t.classList.toggle('text-slate-700', !isSelected);
+            t.classList.toggle('border', !isSelected);
+            t.classList.toggle('border-slate-200', !isSelected);
+          });
+          renderNotes(tabKey);
+        });
+      });
+
+      if (closeNoteModalBtn) closeNoteModalBtn.addEventListener('click', closeNoteModal);
+      if (doneNoteModalBtn) doneNoteModalBtn.addEventListener('click', closeNoteModal);
+      if (noteModal) {
+        noteModal.addEventListener('click', function (e) {
+          if (e.target === noteModal) closeNoteModal();
+        });
+      }
+
+      renderNotes('all');
+
+      // ==========================================
+      // ছবি ও গ্যালারি (ক্লাসরুম, স্টাডি নোটস, নোটিশ, ব্যানার)
+      // ==========================================
+      const GALLERY_ITEMS = [
+        {
+          id: 'gal-room-1',
+          category: 'classroom',
+          categoryLabel: 'ক্লাসরুম',
+          title: 'নিয়মিত শ্রেণিকক্ষ পাঠদান',
+          caption: 'রণচণ্ডী চতুর পাড়ায় রোকন একাডেমির ক্লাসরুমে বিষয়ভিত্তিক পাঠদান ও প্রশ্নোত্তর আলোচনা।',
+          colorA: '#1e1b4b',
+          colorB: '#059669'
+        },
+        {
+          id: 'gal-room-2',
+          category: 'classroom',
+          categoryLabel: 'ক্লাসরুম',
+          title: 'সকাল ও বিকেলের ব্যাচ কার্যক্রম',
+          caption: '৬ষ্ঠ থেকে ১০ম শ্রেণির নির্ধারিত সময় অনুযায়ী সুশৃঙ্খল ব্যাচ পাঠদান।',
+          colorA: '#0f172a',
+          colorB: '#10b981'
+        },
+        {
+          id: 'gal-notes-1',
+          category: 'notes',
+          categoryLabel: 'স্টাডি নোটস',
+          title: 'হ্যান্ডনোট ও অধ্যায়ভিত্তিক সাজেশন',
+          caption: 'ইংরেজি ১ম ও ২য়, গণিত এবং বিজ্ঞান/বা. ও বি. বিষয়ের গোছানো নোটস ও অনুশীলন শীট।',
+          colorA: '#312e81',
+          colorB: '#0d9488'
+        },
+        {
+          id: 'gal-notes-2',
+          category: 'notes',
+          categoryLabel: 'স্টাডি নোটস',
+          title: 'মডেল প্রশ্নপত্র ও রিভিশন গাইড',
+          caption: 'পরীক্ষার আগে দ্রুত প্রস্তুতির জন্য সংক্ষিপ্ত সারসংক্ষেপ ও মডেল টেস্ট প্রশ্ন।',
+          colorA: '#1e293b',
+          colorB: '#059669'
+        },
+        {
+          id: 'gal-notice-1',
+          category: 'notices',
+          categoryLabel: 'নোটিশ',
+          title: 'নতুন ব্যাচে ভর্তি ও ক্লাস সময়সূচি নোটিশ',
+          caption: '৬ষ্ঠ শ্রেণি (বিকাল ৪:০০–৫:৩০), ৭ম ও ৮ম (সকাল ৬:০০–৭:৩০) এবং ৯ম ও ১০ম (সকাল ৭:৩০–৯:৩০ ও বিকাল ৫:৩০–৭:০০)।',
+          colorA: '#1e1b4b',
+          colorB: '#047857'
+        },
+        {
+          id: 'gal-notice-2',
+          category: 'notices',
+          categoryLabel: 'নোটিশ',
+          title: 'অভিভাবক যোগাযোগ ও পরীক্ষার নির্দেশিকা',
+          caption: 'ভর্তি বা যেকোনো তথ্যের জন্য যোগাযোগ করুন: 01309401992 অথবা 01332373390 নম্বরে।',
+          colorA: '#0f172a',
+          colorB: '#0d9488'
+        },
+        {
+          id: 'gal-banner-1',
+          category: 'banners',
+          categoryLabel: 'ব্যানার ও ইভেন্ট',
+          title: 'রোকন একাডেমি — ৭ম বর্ষের মূল ব্যানার',
+          caption: '“শিক্ষাই জাতির মেরুদণ্ড” • প্রতিষ্ঠিত ২০১৯ • রণচণ্ডী চতুর পাড়া।',
+          colorA: '#1e1b4b',
+          colorB: '#f59e0b'
+        },
+        {
+          id: 'gal-banner-2',
+          category: 'banners',
+          categoryLabel: 'ব্যানার ও ইভেন্ট',
+          title: 'একাডেমিক সাফল্য ও বিশেষ ব্যাচ পরিচিতি',
+          caption: '৬ষ্ঠ থেকে ১০ম শ্রেণির নিয়মিত পাঠদান ও পরীক্ষায় সাফল্যের বিশেষ আয়োজন।',
+          colorA: '#0f172a',
+          colorB: '#059669'
+        }
+      ];
+
+      let watermarkEnabled = true;
+      let activeGalleryFilter = 'all';
+
+      function buildGallerySvg(item, large) {
+        const hClass = large ? 'h-64 sm:h-80' : 'h-44';
+        const watermarkSvg = watermarkEnabled
+          ? `
+            <g opacity="0.24" transform="rotate(-18 300 175)">
+              <text x="300" y="168" text-anchor="middle" fill="#ffffff" font-size="24" font-weight="bold" font-family="Hind Siliguri, sans-serif">
+                রোকন একাডেমি • ২০১৯
+              </text>
+              <text x="300" y="196" text-anchor="middle" fill="#a7f3d0" font-size="14" font-weight="bold" font-family="Hind Siliguri, sans-serif">
+                রণচণ্ডী চতুর পাড়া
+              </text>
+            </g>
+          `
+          : '';
+
+        return `
+          <svg viewBox="0 0 600 340" class="w-full ${hClass} rounded-xl block" role="img" aria-label="${item.title}">
+            <defs>
+              <linearGradient id="gbg-${item.id}" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="${item.colorA}" />
+                <stop offset="100%" stop-color="${item.colorB}" />
+              </linearGradient>
+            </defs>
+            <rect width="600" height="340" rx="16" fill="url(#gbg-${item.id})" />
+            <rect x="48" y="38" width="504" height="196" rx="12" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.32)" stroke-width="2" />
+            <rect x="86" y="76" width="126" height="118" rx="10" fill="rgba(255,255,255,0.9)" />
+            <line x1="149" y1="76" x2="149" y2="194" stroke="${item.colorA}" stroke-width="3" />
+            <rect x="242" y="84" width="270" height="16" rx="8" fill="rgba(255,255,255,0.8)" />
+            <rect x="242" y="116" width="215" height="13" rx="6" fill="rgba(255,255,255,0.55)" />
+            <rect x="242" y="144" width="242" height="13" rx="6" fill="rgba(255,255,255,0.55)" />
+            <rect x="242" y="172" width="165" height="13" rx="6" fill="rgba(255,255,255,0.45)" />
+            ${watermarkSvg}
+            <rect x="48" y="250" width="504" height="58" rx="10" fill="rgba(15,23,42,0.58)" />
+            <text x="300" y="274" text-anchor="middle" fill="#a7f3d0" font-size="14" font-weight="bold" font-family="Hind Siliguri, sans-serif">
+              ${item.categoryLabel} • রোকন একাডেমি
+            </text>
+            <text x="300" y="296" text-anchor="middle" fill="#ffffff" font-size="17" font-weight="bold" font-family="Hind Siliguri, sans-serif">
+              ${item.title}
+            </text>
+          </svg>
+        `;
+      }
+
+      const galleryGrid = document.getElementById('gallery-grid');
+      const galleryFilterBtns = document.querySelectorAll('.gallery-filter-btn');
+      const watermarkToggleBtn = document.getElementById('watermark-toggle-btn');
+      const lightboxModal = document.getElementById('lightbox-modal');
+      const lightboxCategory = document.getElementById('lightbox-category');
+      const lightboxTitle = document.getElementById('lightbox-title');
+      const lightboxArtwork = document.getElementById('lightbox-artwork');
+      const lightboxCaption = document.getElementById('lightbox-caption');
+      const closeLightboxBtn = document.getElementById('close-lightbox');
+
+      function renderGallery() {
+        if (!galleryGrid) return;
+        const list = activeGalleryFilter === 'all'
+          ? GALLERY_ITEMS
+          : GALLERY_ITEMS.filter(function (g) { return g.category === activeGalleryFilter; });
+
+        galleryGrid.innerHTML = list.map(function (item) {
+          return `
+            <button
+              type="button"
+              data-gallery-id="${item.id}"
+              class="gallery-card-btn group text-left rounded-2xl bg-slate-50 hover:bg-white p-3.5 border border-slate-200/90 hover:border-academy-300 shadow-xs hover:shadow-md transition-all cursor-pointer focus:outline-none focus:ring-2 focus:ring-academy-700"
+            >
+              <div class="overflow-hidden rounded-xl">
+                ${buildGallerySvg(item, false)}
+              </div>
+              <div class="pt-3 px-1 pb-1">
+                <span class="text-xs font-bold text-emeraldEdu-700">${item.categoryLabel}</span>
+                <h3 class="text-base font-bold text-academy-900 group-hover:text-academy-700 transition-colors mt-0.5">
+                  ${item.title}
+                </h3>
+                <p class="text-xs text-slate-500 mt-1">বড় করে দেখতে ক্লিক করুন</p>
+              </div>
+            </button>
+          `;
+        }).join('');
+
+        document.querySelectorAll('.gallery-card-btn').forEach(function (cardBtn) {
+          cardBtn.addEventListener('click', function () {
+            const id = cardBtn.getAttribute('data-gallery-id');
+            const found = GALLERY_ITEMS.find(function (g) { return g.id === id; });
+            if (found) openLightbox(found);
+          });
+        });
+      }
+
+      function openLightbox(item) {
+        if (!lightboxModal || !lightboxTitle || !lightboxArtwork || !lightboxCaption || !lightboxCategory) return;
+        lightboxCategory.textContent = item.categoryLabel + ' • রোকন একাডেমি (রণচণ্ডী চতুর পাড়া)';
+        lightboxTitle.textContent = item.title;
+        lightboxArtwork.innerHTML = buildGallerySvg(item, true);
+        lightboxCaption.textContent = item.caption;
+        lightboxModal.classList.remove('hidden');
+        if (closeLightboxBtn) closeLightboxBtn.focus();
+      }
+
+      function closeLightbox() {
+        if (lightboxModal) lightboxModal.classList.add('hidden');
+      }
+
+      galleryFilterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeGalleryFilter = btn.getAttribute('data-gallery-filter') || 'all';
+          galleryFilterBtns.forEach(function (b) {
+            const active = b === btn;
+            b.classList.toggle('bg-academy-800', active);
+            b.classList.toggle('text-white', active);
+            b.classList.toggle('bg-slate-100', !active);
+            b.classList.toggle('text-slate-700', !active);
+          });
+          renderGallery();
+        });
+      });
+
+      if (watermarkToggleBtn) {
+        watermarkToggleBtn.addEventListener('click', function () {
+          watermarkEnabled = !watermarkEnabled;
+          watermarkToggleBtn.setAttribute('aria-pressed', String(watermarkEnabled));
+          watermarkToggleBtn.textContent = watermarkEnabled ? 'ওয়াটারমার্ক: চালু' : 'ওয়াটারমার্ক: বন্ধ';
+          renderGallery();
+        });
+      }
+
+      if (closeLightboxBtn) closeLightboxBtn.addEventListener('click', closeLightbox);
+      if (lightboxModal) {
+        lightboxModal.addEventListener('click', function (e) {
+          if (e.target === lightboxModal) closeLightbox();
+        });
+      }
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          closeNoteModal();
+          closeLightbox();
+          toggleMobileMenu(false);
+        }
+      });
+
+      renderGallery();
+
+      // ==========================================
+      // ডাইনামিক ব্যাচ ম্যাচিং, ভর্তি ফর্ম ও প্রিন্টযোগ্য রসিদ
+      // ==========================================
+      const CLASS_SCHEDULE_MAP = {
+        '৬ষ্ঠ শ্রেণি': {
+          tag: 'বিকাল ৪:০০ – ৫:৩০',
+          summaryHtml: '<p><strong>সময়:</strong> বিকাল ৪:০০ – ৫:৩০</p><p class="mt-1"><strong>বিষয়:</strong> ইংরেজি ১ম + ২য়, গণিত, বিজ্ঞান/বা. ও বি.</p>',
+          plainText: 'সময়: বিকাল ৪:০০ – ৫:৩০ | বিষয়: ইংরেজি ১ম + ২য়, গণিত, বিজ্ঞান/বা. ও বি.'
+        },
+        '৭ম শ্রেণি': {
+          tag: 'সকাল ৬:০০ – ৭:৩০',
+          summaryHtml: '<p><strong>সময়:</strong> সকাল ৬:০০ – ৭:৩০</p><p class="mt-1"><strong>বিষয়:</strong> ইংরেজি ১ম + ২য়, গণিত, বিজ্ঞান/বা. ও বি.</p>',
+          plainText: 'সময়: সকাল ৬:০০ – ৭:৩০ | বিষয়: ইংরেজি ১ম + ২য়, গণিত, বিজ্ঞান/বা. ও বি.'
+        },
+        '৮ম শ্রেণি': {
+          tag: 'সকাল ৬:০০ – ৭:৩০',
+          summaryHtml: '<p><strong>সময়:</strong> সকাল ৬:০০ – ৭:৩০</p><p class="mt-1"><strong>বিষয়:</strong> ইংরেজি ১ম + ২য়, গণিত, বিজ্ঞান/বা. ও বি.</p>',
+          plainText: 'সময়: সকাল ৬:০০ – ৭:৩০ | বিষয়: ইংরেজি ১ম + ২য়, গণিত, বিজ্ঞান/বা. ও বি.'
+        },
+        '৯ম শ্রেণি': {
+          tag: 'সকাল ও বিকাল ২ ব্যাচ',
+          summaryHtml: '<p><strong>সকাল ৭:৩০ – ৯:৩০:</strong> ইংরেজি ১ম + ২য়, গণিত</p><p class="mt-1"><strong>বিকাল ৫:৩০ – সন্ধ্যা ৭:০০:</strong> রসায়ন / পদার্থ + জীব / বা. ও বি.</p>',
+          plainText: 'সকাল ৭:৩০ – ৯:৩০ (ইংরেজি ১ম + ২য়, গণিত) | বিকাল ৫:৩০ – সন্ধ্যা ৭:০০ (রসায়ন / পদার্থ + জীব / বা. ও বি.)'
+        },
+        '১০ম শ্রেণি': {
+          tag: 'সকাল ও বিকাল ২ ব্যাচ',
+          summaryHtml: '<p><strong>সকাল ৭:৩০ – ৯:৩০:</strong> ইংরেজি ১ম + ২য়, গণিত</p><p class="mt-1"><strong>বিকাল ৫:৩০ – সন্ধ্যা ৭:০০:</strong> রসায়ন / পদার্থ + জীব / বা. ও বি.</p>',
+          plainText: 'সকাল ৭:৩০ – ৯:৩০ (ইংরেজি ১ম + ২য়, গণিত) | বিকাল ৫:৩০ – সন্ধ্যা ৭:০০ (রসায়ন / পদার্থ + জীব / বা. ও বি.)'
+        }
+      };
+
+      const studentClassSelect = document.getElementById('student-class');
+      const dynamicBatchTag = document.getElementById('dynamic-batch-tag');
+      const dynamicBatchDetails = document.getElementById('dynamic-batch-details');
+
+      function updateDynamicBatchPreview(selectedClass) {
+        if (!dynamicBatchTag || !dynamicBatchDetails) return;
+        const info = CLASS_SCHEDULE_MAP[selectedClass];
+        if (!info) {
+          dynamicBatchTag.textContent = 'শ্রেণি নির্বাচন করুন';
+          dynamicBatchDetails.innerHTML = 'উপর থেকে ৬ষ্ঠ থেকে ১০ম শ্রেণির যেকোনো একটি শ্রেণি নির্বাচন করলে সেই শ্রেণির সঠিক সময় ও বিষয় এখানে দেখা যাবে।';
+          return;
+        }
+        dynamicBatchTag.textContent = info.tag;
+        dynamicBatchDetails.innerHTML = info.summaryHtml;
+      }
+
+      if (studentClassSelect) {
+        studentClassSelect.addEventListener('change', function () {
+          updateDynamicBatchPreview(studentClassSelect.value);
+        });
+      }
+
+      // রুটিন কার্ডের "ভর্তি হন →" লিংক থেকে সরাসরি শ্রেণি সিলেক্ট করা
+      document.querySelectorAll('.quick-enroll-link').forEach(function (link) {
+        link.addEventListener('click', function () {
+          const targetClass = link.getAttribute('data-select-class') || '';
+          if (studentClassSelect && targetClass) {
+            studentClassSelect.value = targetClass;
+            updateDynamicBatchPreview(targetClass);
+          }
+        });
+      });
+
+      const admissionForm = document.getElementById('admission-form');
+      const admissionError = document.getElementById('admission-error');
+      const admissionReceipt = document.getElementById('admission-receipt');
+      const newAdmissionBtn = document.getElementById('new-admission-btn');
+      const printReceiptBtn = document.getElementById('print-receipt-btn');
+
+      function showAdmissionError(msg) {
+        if (!admissionError) return;
+        admissionError.textContent = msg;
+        admissionError.classList.remove('hidden');
+        admissionError.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+
+      function hideAdmissionError() {
+        if (admissionError) {
+          admissionError.textContent = '';
+          admissionError.classList.add('hidden');
+        }
+      }
+
+      if (admissionForm) {
+        admissionForm.addEventListener('submit', function (event) {
+          event.preventDefault();
+          hideAdmissionError();
+
+          try {
+            const studentNameEl = document.getElementById('student-name');
+            const guardianNameEl = document.getElementById('guardian-name');
+            const mobileNumberEl = document.getElementById('mobile-number');
+            const noteEl = document.getElementById('previous-school-note');
+
+            const studentName = studentNameEl ? studentNameEl.value.trim() : '';
+            const guardianName = guardianNameEl ? guardianNameEl.value.trim() : '';
+            const studentClass = studentClassSelect ? studentClassSelect.value.trim() : '';
+            const mobileNumber = mobileNumberEl ? mobileNumberEl.value.trim() : '';
+            const noteText = noteEl ? noteEl.value.trim() : '';
+
+            const normalizedMobile = mobileNumber.replace(/[০-৯]/g, function (d) {
+              return String('০১২৩৪৫৬৭৮৯'.indexOf(d));
+            });
+
+            if (!studentName) {
+              showAdmissionError('অনুগ্রহ করে শিক্ষার্থীর নাম লিখুন।');
+              if (studentNameEl) studentNameEl.focus();
+              return;
+            }
+
+            if (!guardianName) {
+              showAdmissionError('অনুগ্রহ করে অভিভাবকের নাম লিখুন।');
+              if (guardianNameEl) guardianNameEl.focus();
+              return;
+            }
+
+            if (!studentClass || !CLASS_SCHEDULE_MAP[studentClass]) {
+              showAdmissionError('অনুগ্রহ করে ৬ষ্ঠ থেকে ১০ম শ্রেণির মধ্যে একটি শ্রেণি নির্বাচন করুন।');
+              if (studentClassSelect) studentClassSelect.focus();
+              return;
+            }
+
+            if (!/^01[3-9]\d{8}$/.test(normalizedMobile)) {
+              showAdmissionError('অনুগ্রহ করে সঠিক ১১ ডিজিটের মোবাইল নম্বর লিখুন (যেমন: 01309401992)।');
+              if (mobileNumberEl) mobileNumberEl.focus();
+              return;
+            }
+
+            const now = new Date();
+            const randomCode = Math.floor(1000 + Math.random() * 9000);
+            const appId = `RA-${now.getFullYear()}-${randomCode}`;
+            const formattedDate = now.toLocaleDateString('bn-BD', {
+              year: 'numeric',
+              month: 'long',
+              day: 'numeric'
+            });
+
+            const scheduleInfo = CLASS_SCHEDULE_MAP[studentClass];
+
+            document.getElementById('receipt-id').textContent = appId;
+            document.getElementById('receipt-date').textContent = `তারিখ: ${formattedDate}`;
+            document.getElementById('receipt-student-name').textContent = studentName;
+            document.getElementById('receipt-guardian-name').textContent = guardianName;
+            document.getElementById('receipt-class').textContent = studentClass;
+            document.getElementById('receipt-mobile').textContent = mobileNumber;
+            document.getElementById('receipt-schedule').innerHTML = scheduleInfo.summaryHtml;
+            document.getElementById('receipt-note').textContent = noteText || 'উল্লেখ করা হয়নি';
+
+            if (admissionReceipt) {
+              admissionReceipt.classList.remove('hidden');
+              admissionReceipt.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+          } catch (error) {
+            showAdmissionError('আবেদন জমা দেওয়ার সময় একটি সমস্যা হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।');
+          }
+        });
+      }
+
+      if (printReceiptBtn) {
+        printReceiptBtn.addEventListener('click', function () {
+          window.print();
+        });
+      }
+
+      if (newAdmissionBtn && admissionForm && admissionReceipt) {
+        newAdmissionBtn.addEventListener('click', function () {
+          admissionForm.reset();
+          hideAdmissionError();
+          updateDynamicBatchPreview('');
+          admissionReceipt.classList.add('hidden');
+          const firstInput = document.getElementById('student-name');
+          if (firstInput) firstInput.focus();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
+```
